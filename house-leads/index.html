@@ -4,9 +4,9 @@
  <meta charset="utf-8">
  <meta name="viewport" content="width=device-width, initial-scale=1">
  <title>Дома под ключ · Контакты компаний</title>
- <link rel="stylesheet" href="style.css?v=1">
- <script defer src="data.js?v=1"></script>
- <script defer src="app.js?v=1"></script>
+ <link rel="stylesheet" href="style.css?v=2">
+ <script defer src="data.js?v=2"></script>
+ <script defer src="app.js?v=2"></script>
 </head>
 <body>
  <main>
@@ -18,16 +18,17 @@
   <section class="tools" aria-label="Фильтры">
    <label>Поиск компании<input id="search" type="search" placeholder="Название или адрес"></label>
    <label>Статус<select id="status-filter"><option value="">Все статусы</option><option>Новый</option><option>Написала</option><option>Ответили</option><option>Не интересно</option></select></label>
+   <label>Telegram<select id="telegram-filter"><option value="">Все компании</option><option value="any">Есть ссылка</option><option value="chat">Чат / по номеру</option><option value="channel">Каналы</option></select></label>
    <button id="export" type="button">Скачать CSV</button>
   </section>
   <p id="count" role="status"></p>
   <div class="table-wrap">
    <table>
-    <thead><tr><th>A</th><th>B · Компания</th><th>C · Адрес</th><th>D · Рейтинг</th><th>E · Отзывы</th><th>F · WhatsApp</th><th>G · Текст сообщения</th><th>H · Статус</th></tr></thead>
+    <thead><tr><th>A</th><th>B · Компания</th><th>C · Адрес</th><th>D · Рейтинг</th><th>E · Отзывы</th><th>F · Контакты</th><th>G · Текст сообщения</th><th>H · Статус</th></tr></thead>
     <tbody id="rows"></tbody>
    </table>
   </div>
-  <footer>Контакты взяты из публичных карточек Яндекс Карт. Статусы и изменения текста сохраняются в этом браузере. WhatsApp открывает черновик, отправка выполняется вручную.</footer>
+  <footer>Контакты взяты из публичных карточек Яндекс Карт. Каналы Telegram могут не принимать личные сообщения. Статусы и изменения текста сохраняются в этом браузере. Отправка сообщений выполняется вручную.</footer>
  </main>
  <div id="toast" role="status" hidden></div>
 </body>
