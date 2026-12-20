@@ -1,0 +1,17 @@
+<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Moscow-detailing — демо сайта</title><link rel="stylesheet" href="style.css"></head><body>
+<div class="banner">Демо для Moscow-detailing · Концепт сайта</div>
+<header><a class="brand" href="#home">M<span>D</span><small>MOSCOW DETAILING</small></a><nav><a href="#effect">До / После</a><a href="#services">Услуги</a><a href="#about">О студии</a></nav><button class="outline book">Рассчитать стоимость ↗</button><button id="menu" aria-label="Меню" aria-expanded="false">☰</button></header>
+<main><section id="home" class="hero"><div class="eyebrow">Детейлинг-студия · Москва</div><h1>Блеск до <em>деталей</em></h1><p>Деликатная очистка, полировка и защита кузова. Посмотрите, как меняется поверхность.</p><a class="primary" href="#effect">Смотреть результат ↓</a></section>
+<section id="effect"><div class="eyebrow">01 / Результат</div><h2>До и после</h2><div class="compare"><img src="clean.webp" alt="Кузов после полировки"><div class="before"><img src="dirty.webp" alt="Кузов до очистки"></div><div class="divider"><b>‹ ›</b></div><span class="beforeTag">До</span><span class="afterTag">После</span><input aria-label="Сравнить до и после" type="range" min="0" max="100" value="50"></div><p class="note">Иллюстрация результата. Изображения созданы для демонстрации.</p></section>
+<section id="services"><div class="eyebrow">02 / Пакеты</div><h2>Уход за автомобилем</h2><div class="packages">
+<article><small>01</small><h3>Детейлинг-мойка</h3><p>Бережная очистка кузова, дисков и проёмов.</p><strong>от 3 500 ₽</strong><button class="book" data-pack="Детейлинг-мойка">Выбрать ↗</button></article>
+<article><small>02</small><h3>Полировка</h3><p>Удаление мелких рисок и восстановление блеска лака.</p><strong>от 15 000 ₽</strong><button class="book" data-pack="Полировка">Выбрать ↗</button></article>
+<article><small>03</small><h3>Керамика</h3><p>Защитное покрытие кузова после подготовки поверхности.</p><strong>от 25 000 ₽</strong><button class="book" data-pack="Керамика">Выбрать ↗</button></article></div>
+<p class="note">Цены примерные. Итог зависит от размера и состояния автомобиля.</p></section>
+<section id="about"><div class="eyebrow">03 / Студия</div><h2>Moscow-detailing</h2><p>Москва, улица Поляны, 22</p><p>В этом концепте можно подобрать пакет и заранее оценить стоимость ухода за автомобилем.</p><button class="primary book">Рассчитать стоимость ↗</button></section></main>
+<footer>Moscow-detailing · Демонстрационный концепт</footer>
+<dialog><button id="close" aria-label="Закрыть">×</button><div class="eyebrow">Демо · Данные не отправляются</div><h2>Расчёт</h2><form>
+<label>Пакет<select name="pack"><option value="3500">Детейлинг-мойка</option><option value="15000">Полировка</option><option value="25000">Керамика</option></select></label>
+<label>Размер автомобиля<select name="size"><option value="1">Седан / хэтчбек</option><option value="1.25">Кроссовер</option><option value="1.45">Большой внедорожник</option></select></label>
+<output></output><button class="primary">Показать расчёт</button></form><p id="result" hidden></p></dialog>
+<script src="app.js"></script></body></html>
