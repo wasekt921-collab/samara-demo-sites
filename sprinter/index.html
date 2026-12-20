@@ -1,0 +1,43 @@
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111314">
+<title>Спринтер — автосервис в Москве</title><link rel="stylesheet" href="style.css">
+</head><body>
+<div class="demo-banner">Концепт сайта для автосервиса «Спринтер» · Демо</div><main><div id="home"><div class="hero">
+<header><a class="brand" href="#home"><svg viewBox="0 0 52 34" fill="currentColor"><path d="M0 33 16 1h9L9 33zm14 0L30 1h9L23 33zm14 0L44 1h8L36 33z"/></svg>Спринтер</a>
+<nav><a href="#services">Услуги и цены</a><a href="#about">О сервисе</a><a href="#contacts">Контакты</a></nav>
+<button class="border order">Оставить заявку ↗</button><button id="burger" aria-label="Меню" aria-expanded="false">☰</button></header>
+<div class="scene">
+<div class="intro"><div class="label">Москва · Внуково</div>
+<h1>Автосервис<br><em>полного цикла</em></h1>
+<p>Диагностика, обслуживание и ремонт<br>автомобилей европейских марок.</p>
+<button class="cta order">Записаться в сервис <span>↗</span></button></div>
+<div class="machine" role="img" aria-label="Сборка автомобиля в разрезе"><div class="blueprint"></div><div class="ground"></div>
+<svg viewBox="0 0 555 370" id="model" xmlns="http://www.w3.org/2000/svg">
+<defs><mask id="body"><rect width="555" height="370" fill="white"/><circle cx="106" cy="237" r="48" fill="black"/><circle cx="448" cy="237" r="48" fill="black"/></mask>
+<clipPath id="front"><circle cx="106" cy="237" r="48.6"/></clipPath><clipPath id="rear"><circle cx="448" cy="237" r="48.6"/></clipPath></defs>
+<image id="frame" href="frame.webp" width="555" height="370" y="-8" opacity="0"/>
+<image id="shell" href="car.webp" width="555" height="370" mask="url(#body)"/>
+<g id="left"><image href="car.webp" width="555" height="370" clip-path="url(#front)"/></g>
+<g id="right"><image href="car.webp" width="555" height="370" clip-path="url(#rear)"/></g>
+<g id="marks" opacity="0" stroke="#dcff39" fill="none" stroke-width="1" stroke-dasharray="3 4"><path d="M106 237v82M448 237v82M276 200v-90"/></g>
+</svg></div>
+</div>
+<div class="rail"><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Далее">→</button><span id="num">01</span><i></i><span>06</span><strong id="stage">Автомобиль в сборе</strong><a href="#services">Все услуги ↓</a></div>
+</div></div>
+<section id="services"><div class="label">Прайс-лист</div><h2>Услуги и цены</h2><div id="rows"></div><p>Указана начальная стоимость работ без запчастей. Итоговую сумму согласуем после осмотра.</p></section>
+<section id="about"><img src="shop.webp" loading="lazy" alt="Мастер осматривает тормозной диск автомобиля на подъёмнике"><div><div class="label">О сервисе</div><h2>Автосервис «Спринтер»</h2><p>Здесь можно представить специализацию сервиса, марки автомобилей и основные направления работ.</p><p>Сначала выслушаем, что изменилось в поведении машины. Затем покажем результаты диагностики и объясним, какие работы нужны сейчас, а какие можно отложить.</p><button class="cta order">Описать проблему <span>↗</span></button></div></section>
+<section id="contacts"><div class="label">Контакты</div><h2>Москва · Внуково</h2><p>Деревня Лапшинка, 150/1А · Контакты и часы работы уточняются</p><button class="cta order">Оставить заявку <span>↗</span></button></section>
+<footer>Спринтер · Демонстрационный концепт · Цены и услуги для примера<a href="#home">Наверх ↑</a></footer>
+</main>
+<dialog aria-labelledby="title"><button id="close" aria-label="Закрыть">×</button><div class="label">Демо · Без отправки данных</div>
+<h2 id="title">Быстрая заявка</h2><form>
+<label>Услуга<select name="service"><option>Нужна консультация</option></select></label>
+<label>Марка и модель<input name="car" required maxlength="70" pattern=".*\S.*" placeholder="Например, Audi A4"></label>
+<label>Что случилось?<textarea name="problem" required maxlength="600" rows="3" placeholder="Стук при повороте руля"></textarea></label>
+<label>Телефон для связи (необязательно)<input type="tel" name="phone" placeholder="+7 999 000-00-00" maxlength="24"></label>
+<button class="cta">Создать демо-заявку <span>→</span></button></form>
+<div id="result" hidden><p></p><button class="cta">Изменить</button></div></dialog>
+<script src="gsap.js"></script><script src="ScrollTrigger.js"></script><script src="app.js"></script><script src="motion.js"></script></body></html>
+
+
+
