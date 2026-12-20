@@ -96,9 +96,7 @@ gsap.matchMedia().add('(prefers-reduced-motion:no-preference)',()=>{
  $('#home').classList.add('motion')
  const data={t:0}
  scroller=ScrollTrigger.create({trigger:'#home',start:'top top',end:()=>'+='+($('#home').offsetHeight-$('.hero').offsetHeight),scrub:.56,animation:gsap.to(data,{t:10,ease:'none',onUpdate:()=>render(data.t)})})
- gsap.from('.intro > *',{opacity:0,y:15,stagger:.09,duration:.65})
- gsap.from('.machine',{opacity:0,x:35,duration:1,ease:'power3.out'})
+ gsap.from('.machine',{x:20,duration:1,ease:'power3.out'})
  document.querySelectorAll('.row,section h2').forEach(el=>gsap.from(el,{opacity:0,y:22,duration:.55,scrollTrigger:{trigger:el,start:'top 98%',once:true}}))
  return ()=>{scroller=null;$('#home').classList.remove('motion');render(0)}
 })
-
