@@ -1,17 +1,41 @@
-<!doctype html><html lang="ru"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><title>Moscow-detailing — демо сайта</title><link rel="stylesheet" href="style.css"></head><body>
-<div class="banner">Демо для Moscow-detailing · Концепт сайта</div>
-<header><a class="brand" href="#home">M<span>D</span><small>MOSCOW DETAILING</small></a><nav><a href="#effect">До / После</a><a href="#services">Услуги</a><a href="#about">О студии</a></nav><button class="outline book">Рассчитать стоимость ↗</button><button id="menu" aria-label="Меню" aria-expanded="false">☰</button></header>
-<main><section id="home" class="hero"><div class="eyebrow">Детейлинг-студия · Москва</div><h1>Блеск до <em>деталей</em></h1><p>Деликатная очистка, полировка и защита кузова. Посмотрите, как меняется поверхность.</p><a class="primary" href="#effect">Смотреть результат ↓</a></section>
-<section id="effect"><div class="eyebrow">01 / Результат</div><h2>До и после</h2><div class="compare"><img src="clean.webp" alt="Кузов после полировки"><div class="before"><img src="dirty.webp" alt="Кузов до очистки"></div><div class="divider"><b>‹ ›</b></div><span class="beforeTag">До</span><span class="afterTag">После</span><input aria-label="Сравнить до и после" type="range" min="0" max="100" value="50"></div><p class="note">Иллюстрация результата. Изображения созданы для демонстрации.</p></section>
-<section id="services"><div class="eyebrow">02 / Пакеты</div><h2>Уход за автомобилем</h2><div class="packages">
-<article><small>01</small><h3>Детейлинг-мойка</h3><p>Бережная очистка кузова, дисков и проёмов.</p><strong>от 3 500 ₽</strong><button class="book" data-pack="Детейлинг-мойка">Выбрать ↗</button></article>
-<article><small>02</small><h3>Полировка</h3><p>Удаление мелких рисок и восстановление блеска лака.</p><strong>от 15 000 ₽</strong><button class="book" data-pack="Полировка">Выбрать ↗</button></article>
-<article><small>03</small><h3>Керамика</h3><p>Защитное покрытие кузова после подготовки поверхности.</p><strong>от 25 000 ₽</strong><button class="book" data-pack="Керамика">Выбрать ↗</button></article></div>
-<p class="note">Цены примерные. Итог зависит от размера и состояния автомобиля.</p></section>
-<section id="about"><div class="eyebrow">03 / Студия</div><h2>Moscow-detailing</h2><p>Москва, улица Поляны, 22</p><p>В этом концепте можно подобрать пакет и заранее оценить стоимость ухода за автомобилем.</p><button class="primary book">Рассчитать стоимость ↗</button></section></main>
-<footer>Moscow-detailing · Демонстрационный концепт</footer>
-<dialog><button id="close" aria-label="Закрыть">×</button><div class="eyebrow">Демо · Данные не отправляются</div><h2>Расчёт</h2><form>
-<label>Пакет<select name="pack"><option value="3500">Детейлинг-мойка</option><option value="15000">Полировка</option><option value="25000">Керамика</option></select></label>
-<label>Размер автомобиля<select name="size"><option value="1">Седан / хэтчбек</option><option value="1.25">Кроссовер</option><option value="1.45">Большой внедорожник</option></select></label>
-<output></output><button class="primary">Показать расчёт</button></form><p id="result" hidden></p></dialog>
-<script src="app.js"></script></body></html>
+<!doctype html><html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#111314">
+<title>Moscow-detailing — автосервис в Москве</title><link rel="stylesheet" href="style.css">
+</head><body>
+<div class="demo-banner">Демо для Moscow-detailing</div><main><div id="home"><div class="hero">
+<header><a class="brand" href="#home"><svg viewBox="0 0 52 34" fill="currentColor"><path d="M0 33 16 1h9L9 33zm14 0L30 1h9L23 33zm14 0L44 1h8L36 33z"/></svg>Moscow-detailing</a>
+<nav><a href="#services">Услуги сервиса</a><a href="#about">О сервисе</a><a href="#contacts">Контакты</a></nav>
+<button class="border order">Оставить заявку ↗</button><button id="burger" aria-label="Меню" aria-expanded="false">☰</button></header>
+<div class="scene">
+<div class="intro"><div class="label">Москва · улица Поляны, 22</div>
+<h1>Автосервис<br><em>полного цикла</em></h1>
+<p>Диагностика, техническое обслуживание<br>и ремонт автомобилей.</p>
+<button class="cta order">Записаться в сервис <span>↗</span></button></div>
+<div class="machine" role="img" aria-label="Сборка автомобиля в разрезе"><div class="blueprint"></div><div class="ground"></div>
+<svg viewBox="0 0 555 370" id="model" xmlns="http://www.w3.org/2000/svg">
+<defs><mask id="body"><rect width="555" height="370" fill="white"/><circle cx="106" cy="237" r="48" fill="black"/><circle cx="448" cy="237" r="48" fill="black"/></mask>
+<clipPath id="front"><circle cx="106" cy="237" r="48.6"/></clipPath><clipPath id="rear"><circle cx="448" cy="237" r="48.6"/></clipPath></defs>
+<image id="frame" href="frame.webp" width="555" height="370" y="-8" opacity="0"/>
+<image id="shell" href="car.webp" width="555" height="370" mask="url(#body)"/>
+<g id="left"><image href="car.webp" width="555" height="370" clip-path="url(#front)"/></g>
+<g id="right"><image href="car.webp" width="555" height="370" clip-path="url(#rear)"/></g>
+<g id="marks" opacity="0" stroke="#dcff39" fill="none" stroke-width="1" stroke-dasharray="3 4"><path d="M106 237v82M448 237v82M276 200v-90"/></g>
+</svg></div>
+</div>
+<div class="rail"><button id="prev" aria-label="Назад">←</button><button id="next" aria-label="Далее">→</button><span id="num">01</span><i></i><span>06</span><strong id="stage">Автомобиль в сборе</strong><a href="#services">Все услуги ↓</a></div>
+</div></div>
+<section id="services"><div class="label">Направления работ</div><h2>Услуги сервиса</h2><div id="rows"></div><p>Стоимость работ уточняется после диагностики.</p></section>
+<section id="about"><img src="shop.webp" loading="lazy" alt="Мастер осматривает тормозной диск автомобиля на подъёмнике"><div><div class="label">О сервисе</div><h2>Мастерская Moscow-detailing</h2><p>Диагностируем и ремонтируем подвеску, двигатель и навесное оборудование. Проводим техническое обслуживание, мелкий и кузовной ремонт.</p><p>Сначала выслушаем, что изменилось в поведении машины. Затем покажем результаты диагностики и объясним, какие работы нужны сейчас, а какие можно отложить.</p><button class="cta order">Описать проблему <span>↗</span></button></div></section>
+<section id="contacts"><div class="label">Контакты</div><h2>Москва · улица Поляны, 22</h2><p>WhatsApp: +7 977 122-33-44</p><button class="cta order">Оставить заявку <span>↗</span></button></section>
+<footer>Moscow-detailing · Демонстрационный сайт<a href="#home">Наверх ↑</a></footer>
+</main>
+<dialog aria-labelledby="title"><button id="close" aria-label="Закрыть">×</button><div class="label">Демо · Без отправки данных</div>
+<h2 id="title">Быстрая заявка</h2><form>
+<label>Услуга<select name="service"><option>Нужна консультация</option></select></label>
+<label>Марка и модель<input name="car" required maxlength="70" pattern=".*\S.*" placeholder="Например, Audi A4"></label>
+<label>Что случилось?<textarea name="problem" required maxlength="600" rows="3" placeholder="Стук при повороте руля"></textarea></label>
+<label>Телефон для связи (необязательно)<input type="tel" name="phone" placeholder="+7 999 000-00-00" maxlength="24"></label>
+<button class="cta">Создать демо-заявку <span>→</span></button></form>
+<div id="result" hidden><p></p><button class="cta">Изменить</button></div></dialog>
+<script src="gsap.js"></script><script src="ScrollTrigger.js"></script><script src="app.js"></script><script src="motion.js"></script></body></html>
+
