@@ -5,9 +5,9 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#111a17">
   <title>ПаркАвто · Автосервис — концепция</title>
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=4">
   <script defer src="gsap.js"></script>
-  <script defer src="app.js"></script>
+  <script defer src="app.js?v=4"></script>
 </head>
 <body>
   <div class="demo">Демо-концепция для автосервиса · Цены иллюстративные</div>
@@ -43,19 +43,14 @@
       <div class="diagnostic">
         <div class="diagram">
           <div class="car-map" role="group" aria-label="Интерактивная схема автомобиля">
-            <svg viewBox="0 0 640 300" aria-hidden="true">
-              <path class="car-outline" d="M35 205 Q40 175 78 166 L158 152 L223 93 Q247 72 286 72 H390 Q426 72 454 103 L499 151 L561 163 Q599 171 605 204 L607 228 H552 M454 228 H184 M105 228 H36 Z"/>
-              <path class="car-window" d="M177 150 L234 99 Q247 88 269 88 H320 V150 Z M333 88 H390 Q416 89 439 113 L475 150 H333 Z"/>
-              <path class="car-detail" d="M38 193 H600 M202 162 H485 M326 155 V219 M72 175 L111 169 M543 173 L581 183"/>
-              <g class="car-wheel"><circle cx="145" cy="228" r="36"/><circle cx="145" cy="228" r="21"/><circle cx="503" cy="228" r="36"/><circle cx="503" cy="228" r="21"/></g>
-            </svg>
+            <img class="diagnostic-car" src="diagnostic-car.webp" alt="Автомобиль сбоку, схема зон проверки">
             <div class="scan-line" aria-hidden="true"></div>
-            <button class="hotspot" data-node="0" style="--x:13%;--y:59%" aria-label="Двигатель" aria-pressed="true"></button>
-            <button class="hotspot" data-node="1" style="--x:23%;--y:76%" aria-label="Подвеска" aria-pressed="false"></button>
-            <button class="hotspot" data-node="2" style="--x:79%;--y:76%" aria-label="Тормоза" aria-pressed="false"></button>
-            <button class="hotspot" data-node="3" style="--x:43%;--y:50%" aria-label="Электрика" aria-pressed="false"></button>
-            <button class="hotspot" data-node="4" style="--x:32%;--y:65%" aria-label="КПП" aria-pressed="false"></button>
-            <button class="hotspot" data-node="5" style="--x:61%;--y:62%" aria-label="ТО" aria-pressed="false"></button>
+            <button class="hotspot" data-node="0" style="--x:16%;--y:37%" aria-label="Двигатель" aria-pressed="true"></button>
+            <button class="hotspot" data-node="1" style="--x:21%;--y:67%" aria-label="Подвеска" aria-pressed="false"></button>
+            <button class="hotspot" data-node="2" style="--x:78%;--y:72%" aria-label="Тормоза" aria-pressed="false"></button>
+            <button class="hotspot" data-node="3" style="--x:46%;--y:26%" aria-label="Электрика" aria-pressed="false"></button>
+            <button class="hotspot" data-node="4" style="--x:32%;--y:68%" aria-label="КПП" aria-pressed="false"></button>
+            <button class="hotspot" data-node="5" style="--x:59%;--y:52%" aria-label="ТО" aria-pressed="false"></button>
           </div><span>Нажмите на светящуюся точку</span>
         </div>
         <div class="diag-panel">
@@ -79,8 +74,21 @@
       <div class="section-head"><div><p class="kicker">Мастерская</p><h2>Как устроена работа</h2></div><p>Прозрачный процесс от первичного осмотра до выдачи автомобиля.</p></div>
       <div class="work-grid"><div class="work-image"><img src="workshop.webp" alt="Мастер работает с колесным узлом на подъёмнике" loading="lazy"></div>
       <ol class="steps"><li><b>01</b><div><h3>Осмотр</h3><p>Уточняем симптомы и проверяем проблемный узел.</p></div></li><li><b>02</b><div><h3>Согласование</h3><p>Объясняем результат и согласуем перечень работ.</p></div></li><li><b>03</b><div><h3>Ремонт и проверка</h3><p>Выполняем согласованные работы и проверяем результат.</p></div></li></ol></div>
-      <div class="gallery"><h3>Галерея мастерской</h3><p class="gallery-source">Фото из <a href="https://parkavto-solntsevo.netlify.app/#photo" target="_blank" rel="noopener noreferrer">предоставленного референса</a>.</p><div class="gallery-items" id="gallery-items"></div>
-      <div class="gallery-nav"><button id="gallery-prev" aria-label="Предыдущие фотографии">←</button><button id="gallery-next" aria-label="Следующие фотографии">→</button></div></div>
+      <div class="gallery"><h3>Галерея мастерской</h3><p class="gallery-source">Фото из <a href="https://parkavto-solntsevo.netlify.app/#photo" target="_blank" rel="noopener noreferrer">предоставленного референса</a>.</p>
+        <div class="gallery-items" id="gallery-items">
+          <button data-photo="2"><img src="service-3.webp" alt="Работа под капотом"><span>Работа под капотом</span></button>
+          <button data-photo="4"><img src="service-5.webp" alt="Осмотр двигателя"><span>Осмотр двигателя</span></button>
+          <button data-photo="5"><img src="service-6.webp" alt="Работа с проводкой"><span>Работа с проводкой</span></button>
+          <button data-photo="1"><img src="service-2.webp" alt="Разобранная панель салона"><span>Работы в салоне</span></button>
+          <button data-photo="0" hidden><img src="service-1.webp" alt="Панель приборов" loading="lazy"><span>Панель приборов</span></button>
+          <button data-photo="3" hidden><img src="service-4.webp" alt="Работа с деталями" loading="lazy"><span>Работа с деталями</span></button>
+          <button data-photo="6" hidden><img src="service-7.webp" alt="Помещение магазина" loading="lazy"><span>Магазин</span></button>
+          <button data-photo="7" hidden><img src="service-8.webp" alt="Полки с запчастями" loading="lazy"><span>Запчасти</span></button>
+          <button data-photo="8" hidden><img src="service-9.webp" alt="Прилавок магазина" loading="lazy"><span>Прилавок</span></button>
+          <button data-photo="9" hidden><img src="service-10.webp" alt="Ассортимент магазина" loading="lazy"><span>Ассортимент</span></button>
+        </div>
+        <button class="secondary gallery-more" id="gallery-more" aria-expanded="false" aria-controls="gallery-items">Показать все фото</button>
+      </div>
       <dialog id="photo-dialog"><button class="close-photo" aria-label="Закрыть">×</button><img id="large-photo" alt=""><div class="photo-controls"><button id="prev-photo">← Назад</button><span id="photo-label"></span><button id="next-photo">Далее →</button></div></dialog>
     </section>
     <section id="parts" class="parts"><div class="wrap section parts-grid">

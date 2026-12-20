@@ -105,15 +105,12 @@ renderPrices();
 });
 const photos=Array.from({length:10},(_,i)=>['service-'+(i+1)+'.webp','Фото мастерской '+(i+1)]);
 const gallery=$('#gallery-items');
-photos.forEach(([src,label],i)=>{
-  const button=document.createElement('button');
-  button.dataset.photo=String(i);
-  const image=document.createElement('img'); image.src=src; image.alt=label; image.loading='lazy';
-  const caption=document.createElement('span'); caption.textContent=label;
-  button.append(image,caption); gallery.append(button);
+$('#gallery-more').addEventListener('click',()=>{
+  const expanded=$('#gallery-more').getAttribute('aria-expanded')==='true';
+  [...gallery.children].slice(4).forEach(item=>{item.hidden=expanded;});
+  $('#gallery-more').setAttribute('aria-expanded',String(!expanded));
+  $('#gallery-more').textContent=expanded?'Показать все фото':'Свернуть галерею';
 });
-$('#gallery-prev').addEventListener('click',()=>gallery.scrollBy({left:-gallery.clientWidth*.8,behavior:reduced.matches?'auto':'smooth'}));
-$('#gallery-next').addEventListener('click',()=>gallery.scrollBy({left:gallery.clientWidth*.8,behavior:reduced.matches?'auto':'smooth'}));
 const dialog=$('#photo-dialog');
 let photoIndex=0;
 function showPhoto(index) {
